@@ -1,0 +1,11 @@
+{
+  "name": "memory-card",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "towers": "node tools/towers.mjs",
+    "build": "esbuild src/main.js --bundle --minify --format=esm --target=es2020 --outfile=app.js",
+    "check": "node tools/check.mjs"
+  },
+  "devDependencies": { "esbuild": "^0.24.0", "three": "0.186.1" }
+}

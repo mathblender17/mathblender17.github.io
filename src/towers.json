@@ -1,0 +1,247 @@
+{
+ "Adaptive-Image-Preprocessing-for-IOPA-X-rays": {
+  "commits": 9,
+  "pushed": "2025-06-01",
+  "kb": 20125
+ },
+ "Advanced-Calulater": {
+  "commits": 7,
+  "pushed": "2023-11-12",
+  "kb": 6
+ },
+ "AIRL_task_ViT_SAM2": {
+  "commits": 5,
+  "pushed": "2026-01-07",
+  "kb": 497
+ },
+ "amazon-ml-challenge-2025-price-prediction": {
+  "commits": 5,
+  "pushed": "2025-10-27",
+  "kb": 3544
+ },
+ "CAE_autoencoders_CIFAR_10": {
+  "commits": 4,
+  "pushed": "2024-02-23",
+  "kb": 292
+ },
+ "CAE_featureExtraction_MLP400_recognition_CIFAR10": {
+  "commits": 4,
+  "pushed": "2024-02-29",
+  "kb": 71
+ },
+ "CAE_MLP400_Elastic_net_regularisation_batch_norm_hyperpara": {
+  "commits": 4,
+  "pushed": "2024-03-09",
+  "kb": 24
+ },
+ "CarDeck": {
+  "commits": 8,
+  "pushed": "2026-11-01",
+  "kb": 135
+ },
+ "CLI-Assistant": {
+  "commits": 2,
+  "pushed": "2025-07-09",
+  "kb": 12779
+ },
+ "code-vita-finals-toolkit": {
+  "commits": 9,
+  "pushed": "2026-02-22",
+  "kb": 10
+ },
+ "CODEFEST_2024": {
+  "commits": 9,
+  "pushed": "2024-08-04",
+  "kb": 130
+ },
+ "CodeForces_contests": {
+  "commits": 3,
+  "pushed": "2024-08-11",
+  "kb": 40
+ },
+ "CountDown_days": {
+  "commits": 4,
+  "pushed": "2024-04-14",
+  "kb": 5
+ },
+ "Crypto-guard": {
+  "commits": 8,
+  "pushed": "2023-11-12",
+  "kb": 28
+ },
+ "deepwater-ASCII": {
+  "commits": 23,
+  "pushed": "2026-10-20",
+  "kb": 11213
+ },
+ "diagram-finder": {
+  "commits": 6,
+  "pushed": "2025-03-25",
+  "kb": 23
+ },
+ "diagram-galaxy": {
+  "commits": 8,
+  "pushed": "2025-04-09",
+  "kb": 221
+ },
+ "gittuto": {
+  "commits": 7,
+  "pushed": "2024-08-06",
+  "kb": 3
+ },
+ "GlobalAir-Hackathon": {
+  "commits": 9,
+  "pushed": "2025-08-04",
+  "kb": 17964
+ },
+ "great-bengaluru-hack-march-2025": {
+  "commits": 1,
+  "pushed": "2025-03-15",
+  "kb": 1
+ },
+ "kadane-s-alorithm": {
+  "commits": 3,
+  "pushed": "2023-02-07",
+  "kb": 2
+ },
+ "labtest-ocr-api": {
+  "commits": 3,
+  "pushed": "2025-04-29",
+  "kb": 8
+ },
+ "LeetCode_prob": {
+  "commits": 117,
+  "pushed": "2025-02-03",
+  "kb": 212
+ },
+ "LION-advisor_2.o": {
+  "commits": 28,
+  "pushed": "2025-06-16",
+  "kb": 67
+ },
+ "Mastery_meter": {
+  "commits": 4,
+  "pushed": "2024-04-14",
+  "kb": 59
+ },
+ "mathblender17": {
+  "commits": 9,
+  "pushed": "2025-08-12",
+  "kb": 17
+ },
+ "Movie-Ticket-counter": {
+  "commits": 5,
+  "pushed": "2023-11-12",
+  "kb": 8
+ },
+ "multilingual-loan-advisor": {
+  "commits": 15,
+  "pushed": "2025-03-16",
+  "kb": 181008
+ },
+ "Multitouch-Elimination-Game": {
+  "commits": 2,
+  "pushed": "2026-10-31",
+  "kb": 153
+ },
+ "music-player-spotify_like-workings": {
+  "commits": 9,
+  "pushed": "2025-02-13",
+  "kb": 53160
+ },
+ "MySpotifyWrapped": {
+  "commits": 116,
+  "pushed": "2026-11-01",
+  "kb": 59820
+ },
+ "portfolio": {
+  "commits": 4,
+  "pushed": "2023-11-03",
+  "kb": 8
+ },
+ "potpie_genai_fullstack_assignment": {
+  "commits": 22,
+  "pushed": "2026-01-20",
+  "kb": 104
+ },
+ "Realtime-Super-Resolution": {
+  "commits": 1,
+  "pushed": "2024-10-20",
+  "kb": 0
+ },
+ "Ronin": {
+  "commits": 5,
+  "pushed": "2026-10-20",
+  "kb": 171
+ },
+ "sample-space": {
+  "commits": 9,
+  "pushed": "2026-10-24",
+  "kb": 4213
+ },
+ "Sapiens-Robotics-Tasks": {
+  "commits": 31,
+  "pushed": "2026-01-10",
+  "kb": 78547
+ },
+ "sepm-connect-quest": {
+  "commits": 7,
+  "pushed": "2025-04-03",
+  "kb": 187
+ },
+ "SIH-isro-Ai-Ml-image-processing": {
+  "commits": 2,
+  "pushed": "2024-04-05",
+  "kb": 2
+ },
+ "sugaRead_Baba": {
+  "commits": 6,
+  "pushed": "2026-04-03",
+  "kb": 970
+ },
+ "Titanic_survial_prediction": {
+  "commits": 6,
+  "pushed": "2025-01-17",
+  "kb": 16
+ },
+ "tomato_leaf_disease_classifier": {
+  "commits": 6,
+  "pushed": "2025-02-17",
+  "kb": 8
+ },
+ "tryuploads1": {
+  "commits": 7,
+  "pushed": "2023-11-11",
+  "kb": 2
+ },
+ "Voice_clone_ML": {
+  "commits": 1,
+  "pushed": "2023-09-19",
+  "kb": 0
+ },
+ "XAI-AV-Misclassifications": {
+  "commits": 3,
+  "pushed": "2025-07-21",
+  "kb": 39
+ },
+ "XAI_AV_perception": {
+  "commits": 1,
+  "pushed": "2025-03-11",
+  "kb": 0
+ },
+ "yt-tinker": {
+  "commits": 2,
+  "pushed": "2026-11-01",
+  "kb": 85
+ },
+ "zycus-bookable-payable": {
+  "commits": 3,
+  "pushed": "2026-09-15",
+  "kb": 10399
+ },
+ "Companion": {
+  "commits": 26,
+  "pushed": "2026-11-01",
+  "kb": 0
+ }
+}
