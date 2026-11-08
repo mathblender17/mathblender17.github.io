@@ -183,4 +183,45 @@ function empty() {
   return g
 }
 
-export const ICONS = { cardeck, ongaku, smallfigures, kin, ronin, deepwater, samplespace, summon, yttinker, oldsaves, player, empty }
+function bounty() {
+  const phone = box(.9, 1.6, .12, m('#1b1e26'))
+  const screen = box(.76, 1.36, .02, ps1(new T.MeshLambertMaterial({ color: '#ffd23c', flatShading: true, emissive: '#ffd23c', emissiveIntensity: .8 })), 0, 0, .07)
+  const red = m('#ff3b30', .8), cross = group(mesh(new T.TorusGeometry(.26, .035, 4, 16), red), box(.62, .04, .02, red), box(.04, .62, .02, red))
+  cross.position.set(0, .12, .1)
+  const g = group(phone, screen, cross)
+  g.userData.tick = (t) => { screen.material.emissiveIntensity = .6 + Math.abs(Math.sin(t * 3)) * .4; cross.rotation.z = t * .8 }
+  return g
+}
+
+function fatake() {
+  const body = cyl(.2, .2, 1.1, m('#e83a3a', .25), 0, 0, 0, 8)
+  const tip = mesh(new T.ConeGeometry(.24, .38, 8), m('#f2f2f2'), 0, .74, 0)
+  const stick = rod([0, -.5, 0], [0, -1.15, 0], .03, m('#c9a46a'))
+  const fins = group(...[0, 1, 2].map((i) => { const f = box(.04, .32, .3, m('#ffb52e', .3), Math.cos(i * 2.1) * .2, -.45, Math.sin(i * 2.1) * .2); f.rotation.y = -i * 2.1; return f }))
+  const spark = ball(.17, m('#fff0a0', 1), 0, -.66, 0)
+  const g = group(body, tip, stick, fins, spark)
+  g.rotation.z = -.5
+  g.userData.tick = (t) => { spark.scale.setScalar(.7 + Math.abs(Math.sin(t * 23)) * .6); g.position.y = Math.sin(t * 2) * .06 }
+  return g
+}
+
+function postcards() {
+  const card = box(1.7, 1.14, .05, m('#fbf6ea'))
+  const bands = ['#1f4fc4', '#5b8be8', '#ff8fa8', '#ffc46b'].map((c, i) => box(1.5, .2, .02, m(c, .35), 0, .34 - i * .2, .04))
+  const sun = cyl(.18, .18, .02, m('#fff3b0', .9), .3, .12, .055, 10)
+  sun.rotation.x = Math.PI / 2
+  const g = group(card, ...bands, sun, box(1.5, .18, .02, m('#e8cf98', .2), 0, -.42, .04), box(.26, .3, .03, m('#e84a5f', .4), .62, .38, .06))
+  g.rotation.z = .08
+  return g
+}
+
+function vasa() {
+  const sail = (x, h) => group(cyl(.03, .03, h, m('#5a3a20'), x, h / 2 - .1, 0, 5), box(.04, h * .55, .44, m('#f3ecd8'), x + .03, h * .5, 0))
+  const ship = group(box(1.6, .42, .5, m('#8a4b22'), 0, -.32, 0), box(.36, .62, .52, m('#c8902e', .2), -.66, -.12, 0), box(1.62, .08, .52, m('#e2b23c', .35), 0, -.14, 0), sail(-.25, 1.1), sail(.3, 1.25), sail(.7, .8))
+  const g = group(ship, box(2, .08, .9, m('#3f9be8', .4), 0, -.62, 0))
+  // it heels and rights itself, the way it did for a few minutes in 1628
+  g.userData.tick = (t) => { ship.rotation.x = Math.sin(t * .9) * .18; ship.position.y = Math.sin(t * 1.3) * .03 }
+  return g
+}
+
+export const ICONS = { bounty, fatake, postcards, vasa, cardeck, ongaku, smallfigures, kin, ronin, deepwater, samplespace, summon, yttinker, oldsaves, player, empty }

@@ -17,9 +17,9 @@ ul{list-style:none}
 .links a:hover{color:var(--cap)}
 .cardname{font-size:18px;font-weight:500;color:var(--dim);margin-bottom:12px;padding-left:12px}
 .cardname span{color:var(--ink);font-weight:800;margin-left:8px}
-.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(4px,1vh,12px) 8px}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(2px,.6vh,8px) 8px}
 .slot{display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px 4px 10px;text-decoration:none;text-align:center;border-radius:8px;transition:background .2s}
-.ico{display:block;width:100%;height:clamp(84px,calc((100dvh - 190px) / 3),170px)}
+.ico{display:block;width:100%;height:clamp(64px,calc((100dvh - 250px) / 4),150px)}
 .name{font-size:15px;line-height:1.25;color:var(--ink);transition:color .15s}
 .slot:hover .name,.slot:focus-visible .name{color:var(--cap)}
 .slot:hover,.slot:focus-visible{background:#ffffff0d}
@@ -81,9 +81,9 @@ body.open .home{opacity:0;visibility:hidden}
   .lede{margin-top:12px;font-size:18px;line-height:1.4;max-width:none}
   .links{margin-top:10px}
   .cardname{padding-left:0;margin-bottom:4px;font-size:16px}
-  .slots{grid-template-columns:repeat(3,1fr);gap:2px 0}
-  .ico{height:clamp(68px,11.6svh,104px)}
-  .name{font-size:14px}
+  .slots{grid-template-columns:repeat(4,1fr);gap:0}
+  .ico{height:clamp(56px,calc((100svh - 420px) / 4),96px)}
+  .name{font-size:13px}
   .sound{top:calc(var(--gut) + 2px)}
   .save,.save:has(.wide){grid-template-columns:minmax(0,1fr);align-content:start;gap:20px;padding:64px var(--gut) 12px}
   .hold{height:112px;width:112px;margin:0 0 4px -8px}

@@ -35,9 +35,14 @@
   "kb": 24
  },
  "CarDeck": {
-  "commits": 8,
+  "commits": 9,
   "pushed": "2026-11-01",
-  "kb": 135
+  "kb": 205
+ },
+ "city-pop-pixel": {
+  "commits": 1,
+  "pushed": "2026-11-07",
+  "kb": 9
  },
  "CLI-Assistant": {
   "commits": 2,
@@ -99,6 +104,11 @@
   "pushed": "2025-03-15",
   "kb": 1
  },
+ "Indian-Diwali-Fhataka": {
+  "commits": 3,
+  "pushed": "2026-11-08",
+  "kb": 10
+ },
  "kadane-s-alorithm": {
   "commits": 3,
   "pushed": "2023-02-07",
@@ -129,6 +139,11 @@
   "pushed": "2025-08-12",
   "kb": 17
  },
+ "mathblender17.github.io": {
+  "commits": 1,
+  "pushed": "2026-11-01",
+  "kb": 634
+ },
  "Movie-Ticket-counter": {
   "commits": 5,
   "pushed": "2023-11-12",
@@ -150,9 +165,9 @@
   "kb": 53160
  },
  "MySpotifyWrapped": {
-  "commits": 116,
-  "pushed": "2026-11-01",
-  "kb": 59820
+  "commits": 134,
+  "pushed": "2026-11-02",
+  "kb": 59857
  },
  "portfolio": {
   "commits": 4,

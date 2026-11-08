@@ -35,6 +35,10 @@
   <main class="card">
     <h2 class="cardname">Memory Card <span>Cool Shit</span></h2>
     <ul class="slots">
+      <li><a class="slot" href="#bounty" data-color="#e8be3d"><span class="ico"></span><span class="name">The Bounty</span></a></li>
+      <li><a class="slot" href="#fatake" data-color="#ffb52e"><span class="ico"></span><span class="name">Voice Fatake</span></a></li>
+      <li><a class="slot" href="#postcards" data-color="#ff6fa8"><span class="ico"></span><span class="name">Postcards</span></a></li>
+      <li><a class="slot" href="#vasa" data-color="#3f9be8"><span class="ico"></span><span class="name">Vasa short</span></a></li>
       <li><a class="slot" href="#cardeck" data-color="#4fb2ff"><span class="ico"></span><span class="name">CarDeck</span></a></li>
       <li><a class="slot" href="#ongaku" data-color="#ff4a3d"><span class="ico"></span><span class="name">Ongaku Densha</span></a></li>
       <li><a class="slot" href="#smallfigures" data-color="#e8be3d"><span class="ico"></span><span class="name">Small Figures</span></a></li>
@@ -50,6 +54,56 @@
     </ul>
   </main>
 </div>
+
+<section class="save" id="bounty" aria-labelledby="t-bounty">
+  <div class="text">
+    <div class="hold"></div>
+    <h2 id="t-bounty" tabindex="-1">The Bounty</h2>
+    <p class="what">At 6 AM, every phone in the city shows your face.</p>
+    <p class="stats"><span class="state">Ep 1 out</span></p>
+    <p>A stickman manhunt told to you, in second person. One million dollars, deliver this man by midnight, and you fix printers for a living. One episode for every three hours until midnight, each about four minutes and ending on a cliffhanger. Episode 1, Every Phone, ships as a long video, a vertical cut and five shorts. Episode 2 is being made.</p>
+    <p class="made">Story, scripts, image prompts, ElevenLabs voices, edit, thumbnails</p>
+  </div>
+  <figure class="screen"><video src="media/bounty-ep1.mp4" poster="media/bounty-ep1.webp" muted loop playsinline preload="none" aria-label="Clip from The Bounty episode 1: commuters on a train, every phone lighting up at once"></video></figure>
+</section>
+
+<section class="save" id="fatake" data-repo="Indian-Diwali-Fhataka" aria-labelledby="t-fatake">
+  <div class="text">
+    <div class="hold"></div>
+    <h2 id="t-fatake" tabindex="-1">Voice Fatake</h2>
+    <p class="what">Diwali crackers that go off in your voice.</p>
+    <p class="stats"><span class="state">Playable</span></p>
+    <p>Pick one of ten crackers, from a whistling baan to an atom bomb, record two seconds, and your voice gets mixed into the blast. It exports a video, so it lands in a family WhatsApp group as something you can watch, not a link. Made for Diwali.</p>
+    <p class="made">HTML, Web Audio, MediaRecorder, canvas</p>
+    <div class="go"><a class="play" href="https://mathblender17.github.io/Indian-Diwali-Fhataka/">Light one</a><a href="https://github.com/mathblender17/Indian-Diwali-Fhataka">Source</a></div>
+  </div>
+  <figure class="screen"><img src="media/fatake.webp" alt="Voice Fatake: a rocket cracker over a Shubh Deepavali greeting, with ten crackers to pick from" width="960" height="540" loading="lazy"></figure>
+</section>
+
+<section class="save" id="postcards" data-repo="city-pop-pixel" aria-labelledby="t-postcards">
+  <div class="text">
+    <div class="hold"></div>
+    <h2 id="t-postcards" tabindex="-1">Postcards from 80s Japan</h2>
+    <p class="what">Pixel city pop loops for Instagram.</p>
+    <p class="stats"><span class="state">Making reels</span></p>
+    <p>Twelve scenes drawn in code, from a noon beach in Shonan to a rainy crossing at night and a train window at dusk. Pick one, write the postcard label, and it records a seamless 30-second vertical loop. Every motion runs whole cycles, so the end meets the start. The song goes on in Instagram.</p>
+    <p class="made">Canvas pixel art, MediaRecorder, no images</p>
+    <div class="go"><a class="play" href="https://github.com/mathblender17/city-pop-pixel">Read the source</a></div>
+  </div>
+  <figure class="screen"><img src="media/postcards.webp" alt="Three pixel scenes: a rainy crossing at night, a highway at night and a train window at dusk" width="960" height="540" loading="lazy"></figure>
+</section>
+
+<section class="save" id="vasa" aria-labelledby="t-vasa">
+  <div class="text">
+    <div class="hold"></div>
+    <h2 id="t-vasa" tabindex="-1">The Ship That Sank</h2>
+    <p class="what">A cartoon history short about the Vasa.</p>
+    <p class="stats"><span class="state">English and Hindi cuts</span></p>
+    <p>Sweden's grandest warship sailed in 1628 and sank in front of the whole city, minutes later. Flat cartoon characters in a painted 3D Stockholm, a procedural ship that heels as the sea pours in, a narrated script, an original march and synthesised sound, all rendered from code. Built from mromidev's claude-animated-shorts template.</p>
+    <p class="made">Remotion, Three.js, React Three Fiber, Python audio mix</p>
+  </div>
+  <figure class="screen"><img src="media/vasa.webp" alt="Three frames from the short: the king beside the ship, a captain buried in letters, the ship heeling in the harbour" width="960" height="540" loading="lazy"></figure>
+</section>
 
 <section class="save" id="cardeck" data-repo="CarDeck" aria-labelledby="t-cardeck">
   <div class="text">
@@ -70,7 +124,7 @@
     <h2 id="t-ongaku" tabindex="-1">Ongaku Densha</h2>
     <p class="what">Your year of listening as one train ride through Japan.</p>
     <p class="stats"><span class="state">In development</span></p>
-    <p>Thirteen stations, each a different corner of Japanese pop culture and each carrying a real number from your streaming history: sumo rankings, a konbini receipt, a gacha pull, a sumi ink Fuji. It runs in the browser, phone first, and nothing is uploaded. Not affiliated with Spotify.</p>
+    <p>Thirteen stations, each a different corner of Japanese pop culture and each carrying a real number from your streaming history: sumo rankings, a konbini receipt, a gacha pull, a sumi ink Fuji. Now it rides like a train: rail clack, a ticket stamp that slams, sound for every world, tilt parallax, and a conductor who notices your streaks and comebacks. Phone first, nothing is uploaded, not affiliated with Spotify.</p>
     <p class="made">Three.js, TypeScript, Vite, 3D rail world, phone haptics</p>
     <div class="go"><a class="play" href="https://mathblender17.github.io/MySpotifyWrapped/">Board the train</a><a href="https://github.com/mathblender17/MySpotifyWrapped">Source</a></div>
   </div>
@@ -82,8 +136,8 @@
     <div class="hold"></div>
     <h2 id="t-smallfigures" tabindex="-1">Small Figures</h2>
     <p class="what">Big history. Small figures.</p>
-    <p class="stats"><span class="state">Publishing</span></p>
-    <p>A YouTube channel, and Sealed, its fictional stickman survival series. Six strangers, one locked terminal, twelve litres of water. Episodes are cut from my own images and voiceovers, in a grey world with one yellow cap, and every long episode gets chopped into shorts.</p>
+    <p class="stats"><span class="state">Sealed complete</span></p>
+    <p>A YouTube channel, and Sealed, its fictional stickman survival series. Six strangers, one locked terminal, twelve litres of water. It ran for three episodes, cut from my own images and voiceovers in a grey world with one yellow cap, each chopped into shorts. The Bounty is the channel's next series.</p>
     <p class="made">Scripts, image direction, voiceover, edit, thumbnails, brand</p>
   </div>
   <figure class="screen"><video src="media/sealed-ep1.mp4" poster="media/sealed-ep1.webp" muted loop playsinline preload="none" aria-label="Clip from Sealed episode 1: the water maths for six people"></video></figure>

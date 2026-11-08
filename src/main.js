@@ -105,7 +105,7 @@ function stats(live = {}) {
     if (!base) continue
     const p = $('.stats', s), pushed = live[repo]?.pushed_at ?? base.pushed
     $$('b', p).forEach((b) => b.remove())
-    p.insertAdjacentHTML('beforeend', `<b>Last saved ${ago(pushed)}</b><b>${base.commits} commits</b>`)
+    p.insertAdjacentHTML('beforeend', `<b>Last saved ${ago(pushed)}</b><b>${base.commits} commit${base.commits === 1 ? "" : "s"}</b>`)
   }
 }
 stats()
