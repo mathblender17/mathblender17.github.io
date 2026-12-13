@@ -130,16 +130,23 @@ function samplespace() {
 }
 
 function chapterstash() {
-  // an open book with a red ribbon bookmark that dips into it
-  const page = m('#f2efe6'), cover = m('#2a2f3a')
-  const left = group(box(.78, .06, 1.1, cover, -.4, -.04, 0), box(.72, .1, 1.02, page, -.38, .04, 0))
-  const right = group(box(.78, .06, 1.1, cover, .4, -.04, 0), box(.72, .1, 1.02, page, .38, .04, 0))
-  left.rotation.z = .16; right.rotation.z = -.16
-  const ribbon = group(box(.22, .9, .03, m('#e53935', .5), 0, .45, 0))
-  ribbon.position.set(.18, .06, .2)
-  const g = group(left, right, ribbon)
-  g.rotation.set(.55, -.35, 0)
-  g.userData.tick = (t) => { ribbon.rotation.x = -.25 + Math.sin(t * 2) * .2 }
+  // a manhwa "system window": glowing status panel, a sword behind it, the red bookmark on top
+  const glow = ps1(new T.MeshLambertMaterial({ color: '#3fa9ff', flatShading: true, emissive: '#3fa9ff', emissiveIntensity: .9 }))
+  const line = m('#cfe8ff', .8)
+  const win = group(
+    box(1.44, 1.1, .03, m('#0a1530', .3), 0, 0, -.02),
+    box(1.5, .06, .06, glow, 0, .55, 0), box(1.5, .06, .06, glow, 0, -.55, 0),
+    box(.06, 1.16, .06, glow, -.75, 0, 0), box(.06, 1.16, .06, glow, .75, 0, 0),
+    box(1.44, .2, .04, glow, 0, .44, 0),
+    box(.9, .06, .04, line, -.2, .14, .02), box(1.1, .06, .04, line, -.1, -.06, .02), box(.66, .06, .04, line, -.31, -.26, .02),
+    box(.2, .52, .03, m('#e53935', .5), .48, .36, .06))
+  const sword = group(box(.12, 1.8, .04, m('#e8eef7', .5), 0, .4, 0), box(.52, .08, .1, m('#e8be3d', .3), 0, -.52, 0),
+    box(.08, .36, .08, m('#3a2a20'), 0, -.74, 0), ball(.07, m('#e8be3d', .3), 0, -.95, 0, 0))
+  sword.rotation.z = .7
+  sword.position.set(-.2, -.1, .16)
+  const g = group(sword, win)
+  g.rotation.set(.08, -.32, 0)
+  g.userData.tick = (t) => { win.position.y = Math.sin(t * 2) * .04; glow.emissiveIntensity = .7 + Math.abs(Math.sin(t * 1.6)) * .4 }
   return g
 }
 
@@ -197,16 +204,6 @@ function empty() {
   return g
 }
 
-function bounty() {
-  const phone = box(.9, 1.6, .12, m('#1b1e26'))
-  const screen = box(.76, 1.36, .02, ps1(new T.MeshLambertMaterial({ color: '#ffd23c', flatShading: true, emissive: '#ffd23c', emissiveIntensity: .8 })), 0, 0, .07)
-  const red = m('#ff3b30', .8), cross = group(mesh(new T.TorusGeometry(.26, .035, 4, 16), red), box(.62, .04, .02, red), box(.04, .62, .02, red))
-  cross.position.set(0, .12, .1)
-  const g = group(phone, screen, cross)
-  g.userData.tick = (t) => { screen.material.emissiveIntensity = .6 + Math.abs(Math.sin(t * 3)) * .4; cross.rotation.z = t * .8 }
-  return g
-}
-
 function fatake() {
   const body = cyl(.2, .2, 1.1, m('#e83a3a', .25), 0, 0, 0, 8)
   const tip = mesh(new T.ConeGeometry(.24, .38, 8), m('#f2f2f2'), 0, .74, 0)
@@ -229,13 +226,4 @@ function postcards() {
   return g
 }
 
-function vasa() {
-  const sail = (x, h) => group(cyl(.03, .03, h, m('#5a3a20'), x, h / 2 - .1, 0, 5), box(.04, h * .55, .44, m('#f3ecd8'), x + .03, h * .5, 0))
-  const ship = group(box(1.6, .42, .5, m('#8a4b22'), 0, -.32, 0), box(.36, .62, .52, m('#c8902e', .2), -.66, -.12, 0), box(1.62, .08, .52, m('#e2b23c', .35), 0, -.14, 0), sail(-.25, 1.1), sail(.3, 1.25), sail(.7, .8))
-  const g = group(ship, box(2, .08, .9, m('#3f9be8', .4), 0, -.62, 0))
-  // it heels and rights itself, the way it did for a few minutes in 1628
-  g.userData.tick = (t) => { ship.rotation.x = Math.sin(t * .9) * .18; ship.position.y = Math.sin(t * 1.3) * .03 }
-  return g
-}
-
-export const ICONS = { chapterstash, bounty, fatake, postcards, vasa, cardeck, ongaku, smallfigures, kin, ronin, deepwater, samplespace, summon, yttinker, oldsaves, player, empty }
+export const ICONS = { chapterstash, smallfigures, fatake, postcards, cardeck, ongaku, kin, ronin, deepwater, samplespace, summon, yttinker, oldsaves, player, empty }

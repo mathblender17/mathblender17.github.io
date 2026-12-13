@@ -19,7 +19,7 @@ ul{list-style:none}
 .cardname span{color:var(--ink);font-weight:800;margin-left:8px}
 .slots{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(2px,.6vh,8px) 8px}
 .slot{display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px 4px 10px;text-decoration:none;text-align:center;border-radius:8px;transition:background .2s}
-.ico{display:block;width:100%;height:clamp(48px,calc((100dvh - 330px) / 5),150px)}
+.ico{display:block;width:100%;height:clamp(64px,calc((100dvh - 250px) / 4),150px)}
 .name{font-size:15px;line-height:1.25;color:var(--ink);transition:color .15s}
 .slot:hover .name,.slot:focus-visible .name{color:var(--cap)}
 .slot:hover,.slot:focus-visible{background:#ffffff0d}
@@ -60,6 +60,9 @@ body.open .home{opacity:0;visibility:hidden}
 .old{display:grid;grid-template-columns:1fr 1fr;gap:12px 40px;margin-top:24px}
 .old a{display:block;font-weight:800;text-underline-offset:4px}
 .old a:hover{color:var(--cap)}
+.old strong{display:block;font-weight:800}
+.text:not(.wide) .old{grid-template-columns:1fr;gap:10px}
+.text .old+.made{margin-top:24px}
 .old span{display:block;color:var(--dim);font-size:16px;line-height:1.35}
 .status{margin-top:24px;display:grid;gap:10px;max-width:72ch}
 .status div{display:grid;grid-template-columns:7em 1fr;gap:16px}
@@ -83,7 +86,7 @@ body.open .home{opacity:0;visibility:hidden}
   .links{margin-top:10px}
   .cardname{padding-left:0;margin-bottom:4px;font-size:16px}
   .slots{grid-template-columns:repeat(4,1fr);gap:0}
-  .ico{height:clamp(44px,calc((100svh - 470px) / 5),96px)}
+  .ico{height:clamp(56px,calc((100svh - 420px) / 4),96px)}
   .name{font-size:13px}
   .sound{top:calc(var(--gut) + 2px)}
   .save,.save:has(.wide){grid-template-columns:minmax(0,1fr);align-content:start;gap:20px;padding:64px var(--gut) 12px}

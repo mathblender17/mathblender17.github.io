@@ -35,14 +35,12 @@
   <main class="card">
     <h2 class="cardname">Memory Card <span>Cool Shit</span></h2>
     <ul class="slots">
-      <li><a class="slot" href="#chapterstash" data-color="#e53935"><span class="ico"></span><span class="name">Chapter Stash</span></a></li>
-      <li><a class="slot" href="#bounty" data-color="#e8be3d"><span class="ico"></span><span class="name">The Bounty</span></a></li>
+      <li><a class="slot" href="#chapterstash" data-color="#3fa9ff"><span class="ico"></span><span class="name">Chapter Stash</span></a></li>
+      <li><a class="slot" href="#smallfigures" data-color="#e8be3d"><span class="ico"></span><span class="name">Small Figures</span></a></li>
       <li><a class="slot" href="#fatake" data-color="#ffb52e"><span class="ico"></span><span class="name">Voice Fatake</span></a></li>
       <li><a class="slot" href="#postcards" data-color="#ff6fa8"><span class="ico"></span><span class="name">Postcards</span></a></li>
-      <li><a class="slot" href="#vasa" data-color="#3f9be8"><span class="ico"></span><span class="name">Vasa short</span></a></li>
       <li><a class="slot" href="#cardeck" data-color="#4fb2ff"><span class="ico"></span><span class="name">CarDeck</span></a></li>
       <li><a class="slot" href="#ongaku" data-color="#ff4a3d"><span class="ico"></span><span class="name">Ongaku Densha</span></a></li>
-      <li><a class="slot" href="#smallfigures" data-color="#e8be3d"><span class="ico"></span><span class="name">Small Figures</span></a></li>
       <li><a class="slot" href="#kin" data-color="#ffb43c"><span class="ico"></span><span class="name">Kin</span></a></li>
       <li><a class="slot" href="#ronin" data-color="#e0805a"><span class="ico"></span><span class="name">Ronin</span></a></li>
       <li><a class="slot" href="#deepwater" data-color="#3fd4c7"><span class="ico"></span><span class="name">deepwater-ASCII</span></a></li>
@@ -52,8 +50,6 @@
       <li><a class="slot" href="#oldsaves" data-color="#a8bbdd"><span class="ico"></span><span class="name">Old saves</span></a></li>
       <li><a class="slot" href="#player" data-color="#ffffff"><span class="ico"></span><span class="name">Player 1</span></a></li>
       <li><a class="slot" href="#empty" data-color="#3d5a9e"><span class="ico"></span><span class="name">Empty</span></a></li>
-      <li class="blank" aria-hidden="true"></li>
-      <li class="blank" aria-hidden="true"></li>
       <li class="blank" aria-hidden="true"></li>
     </ul>
   </main>
@@ -72,14 +68,19 @@
   <figure class="screen"><img src="media/chapterstash.webp" alt="Chapter Stash on a phone: a grid of manhwa covers, each marked with the chapter number and how long ago it was read" width="960" height="540" loading="lazy"></figure>
 </section>
 
-<section class="save" id="bounty" aria-labelledby="t-bounty">
+<section class="save" id="smallfigures" aria-labelledby="t-smallfigures">
   <div class="text">
     <div class="hold"></div>
-    <h2 id="t-bounty" tabindex="-1">The Bounty</h2>
-    <p class="what">At 6 AM, every phone in the city shows your face.</p>
-    <p class="stats"><span class="state">Ep 1 out</span></p>
-    <p>A stickman manhunt told to you, in second person. One million dollars, deliver this man by midnight, and you fix printers for a living. One episode for every three hours until midnight, each about four minutes and ending on a cliffhanger. Episode 1, Every Phone, ships as a long video, a vertical cut and five shorts. Episode 2 is being made.</p>
-    <p class="made">Story, scripts, image prompts, ElevenLabs voices, edit, thumbnails</p>
+    <h2 id="t-smallfigures" tabindex="-1">Small Figures</h2>
+    <p class="what">Big history. Small figures.</p>
+    <p class="stats"><span class="state">3 series · The Bounty Ep 1 out</span></p>
+    <p>My YouTube channel of short stories told with stickmen and cartoons. I write the scripts, direct the images, voice or cast them, and cut every episode into a long video and shorts.</p>
+    <ul class="old">
+      <li><strong>The Bounty</strong><span>At 6 AM, every phone in the city shows your face. A stickman manhunt told to you, in second person, one four-minute episode for every three hours until midnight.</span></li>
+      <li><strong>Sealed</strong><span>Six strangers, one locked terminal, twelve litres of water. A survival series in a grey world with one yellow cap, complete in three episodes.</span></li>
+      <li><strong>The Ship That Sank</strong><span>A cartoon history short about the Vasa, Sweden's grandest warship, which sank minutes after it sailed in 1628. Rendered from code, in English and Hindi.</span></li>
+    </ul>
+    <p class="made">Story, scripts, image direction, ElevenLabs voices, Remotion and Three.js, edit, thumbnails, brand</p>
   </div>
   <figure class="screen"><video src="media/bounty-ep1.mp4" poster="media/bounty-ep1.webp" muted loop playsinline preload="none" aria-label="Clip from The Bounty episode 1: commuters on a train, every phone lighting up at once"></video></figure>
 </section>
@@ -110,18 +111,6 @@
   <figure class="screen"><img src="media/postcards.webp" alt="Three pixel scenes: a rainy crossing at night, a highway at night and a train window at dusk" width="960" height="540" loading="lazy"></figure>
 </section>
 
-<section class="save" id="vasa" aria-labelledby="t-vasa">
-  <div class="text">
-    <div class="hold"></div>
-    <h2 id="t-vasa" tabindex="-1">The Ship That Sank</h2>
-    <p class="what">A cartoon history short about the Vasa.</p>
-    <p class="stats"><span class="state">English and Hindi cuts</span></p>
-    <p>Sweden's grandest warship sailed in 1628 and sank in front of the whole city, minutes later. Flat cartoon characters in a painted 3D Stockholm, a procedural ship that heels as the sea pours in, a narrated script, an original march and synthesised sound, all rendered from code. Built from mromidev's claude-animated-shorts template.</p>
-    <p class="made">Remotion, Three.js, React Three Fiber, Python audio mix</p>
-  </div>
-  <figure class="screen"><img src="media/vasa.webp" alt="Three frames from the short: the king beside the ship, a captain buried in letters, the ship heeling in the harbour" width="960" height="540" loading="lazy"></figure>
-</section>
-
 <section class="save" id="cardeck" data-repo="CarDeck" aria-labelledby="t-cardeck">
   <div class="text">
     <div class="hold"></div>
@@ -146,18 +135,6 @@
     <div class="go"><a class="play" href="https://mathblender17.github.io/MySpotifyWrapped/">Board the train</a><a href="https://github.com/mathblender17/MySpotifyWrapped">Source</a></div>
   </div>
   <figure class="screen"><img src="media/ongaku.webp" alt="Four stations from the ride: torii gates, a konbini receipt, a pixel gacha reveal and a sumi ink Fuji" width="960" height="540" loading="lazy"></figure>
-</section>
-
-<section class="save" id="smallfigures" aria-labelledby="t-smallfigures">
-  <div class="text">
-    <div class="hold"></div>
-    <h2 id="t-smallfigures" tabindex="-1">Small Figures</h2>
-    <p class="what">Big history. Small figures.</p>
-    <p class="stats"><span class="state">Sealed complete</span></p>
-    <p>A YouTube channel, and Sealed, its fictional stickman survival series. Six strangers, one locked terminal, twelve litres of water. It ran for three episodes, cut from my own images and voiceovers in a grey world with one yellow cap, each chopped into shorts. The Bounty is the channel's next series.</p>
-    <p class="made">Scripts, image direction, voiceover, edit, thumbnails, brand</p>
-  </div>
-  <figure class="screen"><video src="media/sealed-ep1.mp4" poster="media/sealed-ep1.webp" muted loop playsinline preload="none" aria-label="Clip from Sealed episode 1: the water maths for six people"></video></figure>
 </section>
 
 <section class="save" id="kin" data-repo="Companion" aria-labelledby="t-kin">
