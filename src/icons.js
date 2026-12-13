@@ -129,6 +129,20 @@ function samplespace() {
   return g
 }
 
+function chapterstash() {
+  // an open book with a red ribbon bookmark that dips into it
+  const page = m('#f2efe6'), cover = m('#2a2f3a')
+  const left = group(box(.78, .06, 1.1, cover, -.4, -.04, 0), box(.72, .1, 1.02, page, -.38, .04, 0))
+  const right = group(box(.78, .06, 1.1, cover, .4, -.04, 0), box(.72, .1, 1.02, page, .38, .04, 0))
+  left.rotation.z = .16; right.rotation.z = -.16
+  const ribbon = group(box(.22, .9, .03, m('#e53935', .5), 0, .45, 0))
+  ribbon.position.set(.18, .06, .2)
+  const g = group(left, right, ribbon)
+  g.rotation.set(.55, -.35, 0)
+  g.userData.tick = (t) => { ribbon.rotation.x = -.25 + Math.sin(t * 2) * .2 }
+  return g
+}
+
 function summon() {
   const gold = m('#ff9a3c', .85), ring = mesh(new T.TorusGeometry(.92, .055, 5, 24), gold)
   const inner = mesh(new T.TorusGeometry(.7, .02, 4, 24), gold)
@@ -224,4 +238,4 @@ function vasa() {
   return g
 }
 
-export const ICONS = { bounty, fatake, postcards, vasa, cardeck, ongaku, smallfigures, kin, ronin, deepwater, samplespace, summon, yttinker, oldsaves, player, empty }
+export const ICONS = { chapterstash, bounty, fatake, postcards, vasa, cardeck, ongaku, smallfigures, kin, ronin, deepwater, samplespace, summon, yttinker, oldsaves, player, empty }
